@@ -1,0 +1,16 @@
+name: NosmiTpaGift
+version: 1.0
+main: ru.nosmiworld.tpagift.NosmiTpaGift
+api-version: '1.21'
+commands:
+  tpa:
+    description: Отправить запрос на телепортацию
+  tpaccept:
+    description: Принять запрос на телепортацию
+  tpdeny:
+    description: Отклонить запрос на телепортацию
+  tpacancel:
+    description: Отменить отправленный запрос
+  nosmigift:
+    description: Управление новогодними подарками
+    permission: nosmi.gift.admin
