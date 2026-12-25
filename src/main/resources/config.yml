@@ -1,0 +1,12 @@
+tpa:
+  expire-seconds: 60
+  teleport-delay-seconds: 3
+
+gifts:
+  total-required: 15
+  min-nosmiki: 450
+  max-nosmiki: 750
+  nosmiki-command: "nosmiki дать %player% %amount%"
+  final-commands:
+    - "case give %player% platdk 3"
+    - "nosmiki дать %player% 3434"
