@@ -8,5 +8,5 @@ gifts:
   max-nosmiki: 750
   nosmiki-command: "nosmiki дать %player% %amount%"
   final-commands:
-    - "case give %player% platdk 3"
+    - "ncase give %player% platdk 3"
     - "nosmiki дать %player% 3434"
